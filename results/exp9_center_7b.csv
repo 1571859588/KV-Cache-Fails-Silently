@@ -1,0 +1,9 @@
+model,arm,nll,ppl
+Qwen2.5-7B-Instruct,bf16,1.5962,4.93
+Qwen2.5-7B-Instruct,fp8_all,4.0083,55.05
+Qwen2.5-7B-Instruct,fp8_all_calib,5.0937,162.99
+Qwen2.5-7B-Instruct,fp8_skip0,1.6186,5.05
+Qwen2.5-7B-Instruct,fp8_center,0.1823,1.20
+Qwen2.5-7B-Instruct,fp8_center_calib,0.1809,1.20
+Qwen2.5-7B-Instruct,fp8_center,1.7232,5.60
+Qwen2.5-7B-Instruct,fp8_center_calib,1.7455,5.73

@@ -1,0 +1,10 @@
+model,arm,nll,ppl
+Qwen2.5-7B-Instruct,fp8_k_only,4.0083,55.05
+Qwen2.5-7B-Instruct,fp8_v_only,1.6006,4.96
+Qwen2.5-7B-Instruct,fp8_k_had_L0,9.3110,11058.56
+Qwen2.5-7B-Instruct,fp8_k_had_all,9.3138,11090.14
+Qwen2.5-7B-Instruct,fp8_k_had_L0,9.4785,13075.91
+Qwen2.5-7B-Instruct,fp8_k_had_all,9.8413,18793.67
+Qwen2.5-7B-Instruct,fp8_k_had_L0,8.5784,5315.39
+Qwen2.5-7B-Instruct,fp8_k_had_all,9.5930,14662.23
+Qwen2.5-7B-Instruct,fp8_k_had_all,6.8902,982.57

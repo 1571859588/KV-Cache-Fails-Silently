@@ -1,0 +1,5 @@
+transformers>=4.50
+torch>=2.0
+accelerate
+pandas
+dataset-wikitext # or any long text corpus
