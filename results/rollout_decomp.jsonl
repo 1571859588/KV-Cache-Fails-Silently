@@ -1,0 +1,4 @@
+{"model": "Qwen2.5-7B-Instruct", "offset": 0, "L1_static_nll": 4.0039, "L2_incrTF_nll": 4.0553, "L2_minus_L1": 0.0514, "L3_agreement": 0.0353, "L3_first_divergence": 0}
+{"model": "Qwen2.5-1.5B", "offset": 0, "L1_static_nll": 1.8683, "L2_incrTF_nll": 1.8655, "L2_minus_L1": -0.0029, "L3_agreement": 0.0235, "L3_first_divergence": 6}
+{"model": "Qwen2.5-3B-Instruct", "offset": 0, "L1_static_nll": 1.7368, "L2_incrTF_nll": 1.7452, "L2_minus_L1": 0.0084, "L3_agreement": 0.149, "L3_first_divergence": 34}
+{"model": "Meta-Llama-3.1-8B-Instruct", "offset": 0, "L1_static_nll": 1.7613, "L2_incrTF_nll": 1.7662, "L2_minus_L1": 0.005, "L3_agreement": 0.9961, "L3_first_divergence": 252}
