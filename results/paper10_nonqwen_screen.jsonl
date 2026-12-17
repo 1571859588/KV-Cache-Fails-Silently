@@ -1,0 +1,7 @@
+{"model": "GLM-4-9B-Chat", "split": "fused(q=4096,k=256)", "channels": 256, "rho_w": 4.5045, "T": 237.8, "M": 0.0, "mean_s": 1.0754, "mean_eta": 0.351593, "frac_near_tie": 0.1797}
+{"model": "StarCoder2-7B", "split": "separate", "channels": 512, "rho_w": 0.0617, "T": 511.5, "M": 0.0, "mean_s": 2.2422, "mean_eta": 0.008476, "frac_near_tie": 0.2227}
+{"model": "StarCoder2-15B", "split": "separate", "channels": 512, "rho_w": 0.7843, "T": 505.1, "M": 0.0, "mean_s": 2.2889, "mean_eta": 0.122883, "frac_near_tie": 0.1738}
+{"model": "StableLM-2-1.6B", "split": "separate", "channels": 2048, "rho_w": 3.9827, "T": 1968.9, "M": 0.0, "mean_s": 1.7353, "mean_eta": 0.280656, "frac_near_tie": 0.1797}
+{"model": "Pythia-6.9B", "split": "fused(q=4096,k=4096)", "channels": 4096, "rho_w": 0.1562, "T": 4091.9, "M": 0.0, "mean_s": 1.1002, "mean_eta": 0.005337, "frac_near_tie": 0.1895}
+{"model": "Phi-2", "split": "separate", "channels": 2560, "rho_w": 0.0942, "T": 2557.4, "M": 0.0, "mean_s": 1.8768, "mean_eta": 0.00815, "frac_near_tie": 0.2078}
+{"model": "BLOOM-560M", "split": "fused(q=1024,k=1024)", "channels": 1024, "rho_w": 1.1181, "T": 1016.4, "M": 0.0, "mean_s": 0.6979, "mean_eta": 0.029512, "frac_near_tie": 0.1973}

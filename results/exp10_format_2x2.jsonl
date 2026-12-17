@@ -1,0 +1,7 @@
+{"model": "Qwen2.5-7B-Instruct", "arm": "bf16", "nll": 1.5962, "ppl": 4.934}
+{"model": "Qwen2.5-7B-Instruct", "arm": "fp8_sym_pt_e4m3", "nll": 4.0039, "ppl": 54.813}
+{"model": "Qwen2.5-7B-Instruct", "arm": "fp8_asym_ch", "nll": 1.6022, "ppl": 4.964}
+{"model": "Qwen2.5-7B-Instruct", "arm": "int8_sym_pt", "nll": 1.6087, "ppl": 4.996}
+{"model": "Qwen2.5-7B-Instruct", "arm": "int8_sym_ch", "nll": 1.597, "ppl": 4.938}
+{"model": "Qwen2.5-7B-Instruct", "arm": "int8_asym_pt", "nll": 1.6079, "ppl": 4.993}
+{"model": "Qwen2.5-7B-Instruct", "arm": "int8_asym_ch", "nll": 1.5975, "ppl": 4.941}

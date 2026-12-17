@@ -1,0 +1,1 @@
+{"layout": [4, 1024, 128], "residual_ratio": 0.035, "dc_cos_min": 0.999, "dc_cos_mean": 0.999, "residual_dlogit_std": 0.0503, "full_dlogit_std": 1.4919, "err_rms_single": 0.0298, "err_rms_exact": 0.6737, "err_rms_raw": 0.6602}

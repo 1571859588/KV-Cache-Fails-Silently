@@ -1,0 +1,1 @@
+{"model": "Qwen2.5-7B-Instruct", "absmax": 172.0, "scale_e4m3_absmax_over_448": 0.38393, "scale_e5m2_absmax_over_57344": 0.0029994, "k_std": 26.684, "dc_rms": 26.684}

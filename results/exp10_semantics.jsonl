@@ -1,0 +1,10 @@
+{"model": "Qwen2.5-7B-Instruct", "arm": "bf16", "nll": 1.596214771270752}
+{"model": "Qwen2.5-7B-Instruct", "arm": "S1_sym_pt_e4m3", "nll": 4.00393533706665, "ppl": 54.81343548931645}
+{"model": "Qwen2.5-7B-Instruct", "arm": "S2_asym_ch", "nll": 1.5998769998550415, "ppl": 4.952423238154696}
+{"model": "Qwen2.5-7B-Instruct", "arm": "S3_asym_pt", "nll": 1.6099138259887695, "ppl": 5.002380134097462}
+{"model": "Qwen2.5-7B-Instruct", "arm": "S4_sym_ch", "nll": 1.5980963706970215, "ppl": 4.943612655452144}
+{"model": "Qwen2.5-7B-Instruct", "arm": "S0_sym_pt_e5m2", "nll": 2.3072988986968994, "ppl": 10.047249331623128}
+{"model": "Qwen2.5-7B-Instruct", "arm": "K_only_e4m3", "nll": 4.008281707763672, "ppl": 55.052193488652854}
+{"model": "Qwen2.5-7B-Instruct", "arm": "K_only_e5m2", "nll": 2.3079473972320557, "ppl": 10.053767071240914}
+{"model": "Qwen2.5-7B-Instruct", "arm": "e4m3_err_rolled", "nll": 2.334341287612915, "ppl": 10.322658026656892}
+{"model": "Qwen2.5-7B-Instruct", "arm": "e5m2_err_scaled_to_e4", "nll": 1.9373456239700317, "ppl": 6.940304321864276}

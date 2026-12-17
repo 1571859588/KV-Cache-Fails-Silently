@@ -1,0 +1,6 @@
+{"model": "Qwen2.5-7B-Instruct", "arm": "bf16", "nll": 1.5962, "ppl": 4.934}
+{"model": "Qwen2.5-7B-Instruct", "arm": "fp8_e4m3", "nll": 4.0039, "ppl": 54.813}
+{"model": "Qwen2.5-7B-Instruct", "arm": "int8_sym_pertensor", "nll": 1.6087, "ppl": 4.996}
+{"model": "Qwen2.5-7B-Instruct", "arm": "int8_sym_perchannel", "nll": 1.597, "ppl": 4.938}
+{"model": "Qwen2.5-7B-Instruct", "arm": "int8_asym_pertensor", "nll": 5.6607, "ppl": 287.346}
+{"model": "Qwen2.5-7B-Instruct", "arm": "int8_asym_perchannel", "nll": 3.6261, "ppl": 37.566}

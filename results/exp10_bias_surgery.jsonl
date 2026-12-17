@@ -1,0 +1,19 @@
+{"model": "Qwen2.5-7B-Instruct", "surgery": "qwen_zero", "desc": "zero old-norm=604.0", "kv": "bf16", "seed": 0, "nll": 9.314460754394531, "ppl": 11097.340393421928}
+{"model": "Qwen2.5-7B-Instruct", "surgery": "qwen_zero", "desc": "zero old-norm=604.0", "kv": "fp8", "seed": 0, "nll": 9.368844032287598, "ppl": 11717.562132099933}
+{"model": "Qwen2.5-7B-Instruct", "surgery": "none", "desc": "none", "kv": "bf16", "seed": 0, "nll": 1.596214771270752, "ppl": 4.934319502453424}
+{"model": "Qwen2.5-7B-Instruct", "surgery": "none", "desc": "none", "kv": "fp8", "seed": 0, "nll": 1.616335391998291, "ppl": 5.034606609811608}
+{"model": "Meta-Llama-3.1-8B-Instruct", "surgery": "llama_inject", "desc": "inject norm=605.0 dim=1024", "kv": "bf16", "seed": 0, "nll": 3.570298910140991, "ppl": 35.52721100830842}
+{"model": "Meta-Llama-3.1-8B-Instruct", "surgery": "llama_inject", "desc": "inject norm=605.0 dim=1024", "kv": "fp8", "seed": 0, "nll": 3.5650174617767334, "ppl": 35.34007049931269}
+{"model": "Qwen2.5-7B-Instruct", "surgery": "qwen_zero", "full": true, "desc": "zero old-norm=604.0", "kv": "fp8", "seed": 0, "nll": 9.39449691772461, "ppl": 12022.040082923606}
+{"model": "Qwen2.5-7B-Instruct", "surgery": "none", "full": true, "desc": "none", "kv": "fp8", "seed": 0, "nll": 4.00393533706665, "ppl": 54.81343548931645}
+{"model": "Meta-Llama-3.1-8B-Instruct", "surgery": "llama_inject", "full": true, "desc": "inject norm=605.0 dim=1024", "kv": "fp8", "seed": 0, "nll": 3.6484692096710205, "ppl": 38.41581445854867}
+{"model": "Meta-Llama-3.1-8B-Instruct", "surgery": "none", "full": true, "desc": "none", "kv": "fp8", "seed": 0, "nll": 1.7612675428390503, "ppl": 5.819809579092195}
+{"model": "Meta-Llama-3.1-8B-Instruct", "surgery": "none", "full": true, "desc": "none", "kv": "bf16", "seed": 0, "nll": 1.7619295120239258, "ppl": 5.823663389106405}
+{"model": "Qwen2.5-1.5B", "surgery": "none", "full": true, "desc": "none", "kv": "bf16", "seed": 0, "nll": 1.764634370803833, "ppl": 5.8394368990972225}
+{"model": "Qwen2.5-1.5B", "surgery": "none", "full": true, "desc": "none", "kv": "fp8", "seed": 0, "nll": 1.8683137893676758, "ppl": 6.477364983837155}
+{"model": "Phi-3-mini-4k-instruct", "surgery": "none", "full": true, "desc": "none", "kv": "bf16", "seed": 0, "nll": 1.1694889068603516, "ppl": 3.2203463209415997}
+{"model": "Phi-3-mini-4k-instruct", "surgery": "none", "full": true, "desc": "none", "kv": "fp8", "seed": 0, "nll": 1.1650950908660889, "ppl": 3.2062277516812667}
+{"model": "Qwen2.5-0.5B", "surgery": "none", "full": true, "desc": "none", "kv": "bf16", "seed": 0, "nll": 2.024716377258301, "ppl": 7.5739624919687305}
+{"model": "Qwen2.5-0.5B", "surgery": "none", "full": true, "desc": "none", "kv": "fp8", "seed": 0, "nll": 2.0377345085144043, "ppl": 7.673205910164556}
+{"model": "Yi-1.5-6B", "surgery": "none", "full": true, "desc": "none", "kv": "bf16", "seed": 0, "nll": 1.094582438468933, "ppl": 2.987934776252587}
+{"model": "Yi-1.5-6B", "surgery": "none", "full": true, "desc": "none", "kv": "fp8", "seed": 0, "nll": 1.0980167388916016, "ppl": 2.998213882584181}

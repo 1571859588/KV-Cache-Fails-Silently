@@ -1,0 +1,11 @@
+ROW {"arm": "native", "flip_mass": 474.15}
+ROW {"arm": "synthetic", "seed": 0, "flip_mass": 479.0}
+ROW {"arm": "synthetic", "seed": 1, "flip_mass": 475.8}
+ROW {"arm": "synthetic", "seed": 2, "flip_mass": 476.55}
+ROW {"arm": "synthetic", "seed": 3, "flip_mass": 472.24}
+ROW {"arm": "synthetic", "seed": 4, "flip_mass": 476.38}
+ROW {"arm": "synthetic", "seed": 5, "flip_mass": 476.22}
+ROW {"arm": "synthetic", "seed": 6, "flip_mass": 477.43}
+ROW {"arm": "synthetic", "seed": 7, "flip_mass": 477.0}
+ROW {"arm": "synthetic", "seed": 8, "flip_mass": 478.51}
+ROW {"arm": "synthetic", "seed": 9, "flip_mass": 477.31}

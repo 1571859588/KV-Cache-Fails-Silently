@@ -1,0 +1,2 @@
+{"model": "Qwen2.5-1.5B", "arm": "original", "delta_std": 11.899665, "delta_absmean": 3.702302, "r_norm": 1194.063}
+{"model": "Qwen2.5-1.5B", "arm": "synth_sign", "delta_std": 13.378094, "delta_absmean": 4.004058, "r_norm": 1234.0496}

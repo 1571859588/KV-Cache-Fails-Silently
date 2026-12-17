@@ -1,0 +1,31 @@
+n=28 layers
+layer  0 gain=  213.682 scale_proxy=    0.162
+layer  1 gain=    1.002 scale_proxy=    0.100
+layer  2 gain=    1.000 scale_proxy=    0.127
+layer  3 gain=    1.003 scale_proxy=    0.136
+layer  4 gain=    1.003 scale_proxy=    0.112
+layer  5 gain=    1.002 scale_proxy=    0.101
+layer  6 gain=    1.003 scale_proxy=    0.111
+layer  7 gain=    1.004 scale_proxy=    0.089
+layer  8 gain=    1.003 scale_proxy=    0.102
+layer  9 gain=    1.000 scale_proxy=    0.082
+layer 10 gain=    1.001 scale_proxy=    0.105
+layer 11 gain=    1.001 scale_proxy=    0.108
+layer 12 gain=    1.001 scale_proxy=    0.100
+layer 13 gain=    1.002 scale_proxy=    0.096
+layer 14 gain=    1.002 scale_proxy=    0.086
+layer 15 gain=    1.002 scale_proxy=    0.098
+layer 16 gain=    1.001 scale_proxy=    0.084
+layer 17 gain=    1.000 scale_proxy=    0.088
+layer 18 gain=    1.001 scale_proxy=    0.081
+layer 19 gain=    1.001 scale_proxy=    0.073
+layer 20 gain=    1.000 scale_proxy=    0.080
+layer 21 gain=    1.002 scale_proxy=    0.069
+layer 22 gain=    1.001 scale_proxy=    0.066
+layer 23 gain=    1.002 scale_proxy=    0.075
+layer 24 gain=    1.002 scale_proxy=    0.067
+layer 25 gain=    1.002 scale_proxy=    0.059
+layer 26 gain=    1.002 scale_proxy=    0.052
+layer 27 gain=    1.076 scale_proxy=    0.060
+Spearman(gain, scale_proxy) = +0.187 (p=0.3395)
+Spearman excluding L0 = +0.090 (p=0.655)

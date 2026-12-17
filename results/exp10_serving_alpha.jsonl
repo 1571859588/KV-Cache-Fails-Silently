@@ -1,0 +1,6 @@
+{"alpha": "1.02", "mode": "app", "model": "alpha_1.02", "f1_hotpotqa": 0.0622, "f1_qasper": 0.1617, "f1_mean": 0.112}
+{"alpha": "1.01", "mode": "app", "model": "alpha_1.01", "f1_hotpotqa": 0.0667, "f1_qasper": 0.0882, "f1_mean": 0.0775}
+{"alpha": "1.00", "mode": "app", "model": "alpha_1.00", "f1_hotpotqa": 0.0762, "f1_qasper": 0.0457, "f1_mean": 0.061}
+{"alpha": "0.99", "mode": "app", "model": "alpha_0.99", "f1_hotpotqa": 0.0591, "f1_qasper": 0.0194, "f1_mean": 0.0393}
+{"alpha": "1.00", "mode": "tpot", "model": "alpha_1.00", "tpot_ms": 46.95}
+{"alpha": "0.99", "mode": "tpot", "model": "alpha_0.99", "tpot_ms": 47.41}

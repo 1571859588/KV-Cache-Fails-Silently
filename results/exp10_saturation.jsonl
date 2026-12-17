@@ -1,0 +1,32 @@
+{"arm": "sat_stats", "layer": 0, "frac_gt448": 0.0, "max_abs": 172.0}
+{"arm": "sat_stats", "layer": 1, "frac_gt448": 0.0, "max_abs": 64.5}
+{"arm": "sat_stats", "layer": 2, "frac_gt448": 0.0, "max_abs": 31.75}
+{"arm": "sat_stats", "layer": 3, "frac_gt448": 0.0, "max_abs": 74.0}
+{"arm": "sat_stats", "layer": 4, "frac_gt448": 0.0, "max_abs": 12.3125}
+{"arm": "sat_stats", "layer": 5, "frac_gt448": 0.0, "max_abs": 17.125}
+{"arm": "sat_stats", "layer": 6, "frac_gt448": 0.0, "max_abs": 18.25}
+{"arm": "sat_stats", "layer": 7, "frac_gt448": 0.0, "max_abs": 15.3125}
+{"arm": "sat_stats", "layer": 8, "frac_gt448": 0.0, "max_abs": 15.875}
+{"arm": "sat_stats", "layer": 9, "frac_gt448": 0.0, "max_abs": 17.625}
+{"arm": "sat_stats", "layer": 10, "frac_gt448": 0.0, "max_abs": 15.625}
+{"arm": "sat_stats", "layer": 11, "frac_gt448": 0.0, "max_abs": 15.25}
+{"arm": "sat_stats", "layer": 12, "frac_gt448": 0.0, "max_abs": 21.125}
+{"arm": "sat_stats", "layer": 13, "frac_gt448": 0.0, "max_abs": 43.75}
+{"arm": "sat_stats", "layer": 14, "frac_gt448": 0.0, "max_abs": 20.25}
+{"arm": "sat_stats", "layer": 15, "frac_gt448": 0.0, "max_abs": 28.75}
+{"arm": "sat_stats", "layer": 16, "frac_gt448": 0.0, "max_abs": 21.875}
+{"arm": "sat_stats", "layer": 17, "frac_gt448": 0.0, "max_abs": 17.125}
+{"arm": "sat_stats", "layer": 18, "frac_gt448": 0.0, "max_abs": 16.125}
+{"arm": "sat_stats", "layer": 19, "frac_gt448": 0.0, "max_abs": 48.75}
+{"arm": "sat_stats", "layer": 20, "frac_gt448": 0.0, "max_abs": 15.9375}
+{"arm": "sat_stats", "layer": 21, "frac_gt448": 0.0, "max_abs": 18.375}
+{"arm": "sat_stats", "layer": 22, "frac_gt448": 0.0, "max_abs": 15.875}
+{"arm": "sat_stats", "layer": 23, "frac_gt448": 0.0, "max_abs": 18.0}
+{"arm": "sat_stats", "layer": 24, "frac_gt448": 0.0, "max_abs": 17.0}
+{"arm": "sat_stats", "layer": 25, "frac_gt448": 0.0, "max_abs": 17.75}
+{"arm": "sat_stats", "layer": 26, "frac_gt448": 0.0, "max_abs": 17.0}
+{"arm": "sat_stats", "layer": 27, "frac_gt448": 0.0, "max_abs": 418.0}
+{"arm": "e4m3", "nll": 4.0083, "ppl": 55.05}
+{"arm": "e5m2", "nll": 2.3079, "ppl": 10.05}
+{"arm": "clip448_e5m2", "nll": 2.3079, "ppl": 10.05}
+{"arm": "clip448_only_bf16", "nll": 1.5962, "ppl": 4.93}

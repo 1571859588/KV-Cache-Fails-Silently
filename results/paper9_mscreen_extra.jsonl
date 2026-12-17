@@ -1,0 +1,2 @@
+{"model":"Qwen2.5-3B-Instruct","rho_weight_only":6.8081,"M":242.4099,"channels":256,"frac_near_tie":0.171875,"verdict":"hidden positive"}
+{"model":"Qwen2.5-14B-Instruct-AWQ","rho_weight_only":1.3352,"M_dequant":1008.3094,"M_gated":0,"channels":1024,"frac_near_tie":0.1572265625,"verdict":"safe"}

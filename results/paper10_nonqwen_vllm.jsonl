@@ -1,0 +1,9 @@
+{"model": "nonqwen/glm4", "kv_cache_dtype": "auto", "nll": 2.71577, "ppl": 15.1162, "n": 256}
+{"model": "nonqwen/glm4", "kv_cache_dtype": "fp8_e4m3", "nll": 2.744563, "ppl": 15.5578, "n": 256}
+{"model": "nonqwen/pythia_6_9b", "kv_cache_dtype": "auto", "nll": 1.940008, "ppl": 6.9588, "n": 256}
+{"model": "nonqwen/pythia_6_9b", "kv_cache_dtype": "fp8_e4m3", "nll": 2.202062, "ppl": 9.0436, "n": 256}
+{"model": "nonqwen/starcoder2_7b", "kv_cache_dtype": "auto", "nll": 1.376439, "ppl": 3.9608, "n": 256}
+{"model": "nonqwen/starcoder2_7b", "kv_cache_dtype": "fp8_e4m3", "nll": 1.37746, "ppl": 3.9648, "n": 256}
+{"model": "nonqwen/stablelm2_1_6b", "kv_cache_dtype": "auto", "nll": 1.662112, "ppl": 5.2704, "n": 256}
+{"model": "nonqwen/stablelm2_1_6b", "kv_cache_dtype": "fp8_e4m3", "nll": 1.70292, "ppl": 5.49, "n": 256}
+{"model": "nonqwen/phi2", "kv_cache_dtype": "auto", "nll": 2.166571, "ppl": 8.7283, "n": 256}

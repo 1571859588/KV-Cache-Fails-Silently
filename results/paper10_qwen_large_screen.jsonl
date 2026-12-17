@@ -1,0 +1,2 @@
+{"model": "Qwen2.5-32B-Instruct", "split": "separate", "channels": 1024, "rho_w": 1.5693, "T": 1005.7, "M": 0.0, "mean_s": 2.0966, "mean_eta": 0.159245, "frac_near_tie": 0.1787}
+{"model": "Qwen2.5-72B-Instruct", "split": "separate", "channels": 1024, "rho_w": 2.7453, "T": 977.3, "M": 0.0, "mean_s": 1.1544, "mean_eta": 0.223751, "frac_near_tie": 0.1592}

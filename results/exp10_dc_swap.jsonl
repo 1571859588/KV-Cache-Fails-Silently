@@ -1,0 +1,10 @@
+{"arm": "fp8_native", "nll": 1.5962, "ppl": 4.93, "gap": 0.0}
+{"arm": "fp8_centered", "nll": 1.7283, "ppl": 5.63, "gap": 0.1321}
+{"arm": "fp8_resynth_match", "nll": 1.7278, "ppl": 5.63, "gap": 0.1316}
+{"arm": "fp8_resynth20", "nll": 1.6851, "ppl": 5.39, "gap": 0.0889}
+{"arm": "bf16_resynth20", "nll": 1.6851, "gap": 0.0889}
+{"arm": "fp8_native", "nll": 3.9455, "ppl": 51.7, "gap": 2.3493}
+{"arm": "fp8_centered", "nll": 1.7273, "ppl": 5.63, "gap": 0.131}
+{"arm": "fp8_resynth_match", "nll": 1.7756, "ppl": 5.9, "gap": 0.1793}
+{"arm": "fp8_resynth20", "nll": 1.7509, "ppl": 5.76, "gap": 0.1547}
+{"arm": "bf16_resynth20", "nll": 1.6851, "gap": 0.0889}

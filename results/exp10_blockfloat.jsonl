@@ -1,0 +1,5 @@
+{"model": "Qwen2.5-7B-Instruct", "arm": "bf16", "nll": 1.5962, "ppl": 4.934}
+{"model": "Qwen2.5-7B-Instruct", "arm": "fp8_e4m3", "nll": 4.0039, "ppl": 54.813}
+{"model": "Qwen2.5-7B-Instruct", "arm": "mxfp8", "nll": 4.0145, "ppl": 55.396}
+{"model": "Qwen2.5-7B-Instruct", "arm": "nvfp4", "nll": 4.7451, "ppl": 115.015}
+{"model": "Qwen2.5-7B-Instruct", "arm": "int8_sym", "nll": 1.6143, "ppl": 5.024}

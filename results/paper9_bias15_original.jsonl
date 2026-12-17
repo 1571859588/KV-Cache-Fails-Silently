@@ -1,0 +1,2 @@
+{"model": "Qwen2.5-1.5B", "transform": "original", "kv": "bf16", "nll": 2.5391, "ppl": 12.668, "bias_param": "model.layers.0.self_attn.k_proj.bias", "applied": "unchanged", "seed": 0, "n_quantized_tensors": 0, "protocol": "generic_cache_fakequant_bias_transform"}
+{"model": "Qwen2.5-1.5B", "transform": "original", "kv": "fp8", "nll": 2.7481, "ppl": 15.613, "bias_param": "model.layers.0.self_attn.k_proj.bias", "applied": "unchanged", "seed": 0, "n_quantized_tensors": 56, "protocol": "generic_cache_fakequant_bias_transform"}

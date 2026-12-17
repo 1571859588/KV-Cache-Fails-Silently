@@ -1,0 +1,5 @@
+{"model": "Qwen2.5-7B-base", "ctx": 32768, "arm": "bf16", "nll_bf16": 1.0953, "nll": 1.0953, "gap": 0.0, "ppl": 2.99, "protocol": "longctx_fakequant_k_only"}
+{"model": "Qwen2.5-7B-base", "ctx": 32768, "arm": "post_sym", "nll_bf16": 1.0953, "nll": 6.1048, "gap": 5.0095, "ppl": 448.0, "protocol": "longctx_fakequant_k_only"}
+{"model": "Qwen2.5-7B-base", "ctx": 32768, "arm": "post_zp", "nll_bf16": 1.0953, "nll": 1.0952, "gap": -0.0001, "ppl": 2.99, "protocol": "longctx_fakequant_k_only"}
+{"model": "Qwen2.5-7B-base", "ctx": 32768, "arm": "pre_sym", "nll_bf16": 1.0953, "nll": 7.1805, "gap": 6.0852, "ppl": 1313.561, "protocol": "longctx_fakequant_k_only"}
+{"model": "Qwen2.5-7B-base", "ctx": 32768, "arm": "pre_zp", "nll_bf16": 1.0953, "nll": 1.0964, "gap": 0.0011, "ppl": 2.993, "protocol": "longctx_fakequant_k_only"}

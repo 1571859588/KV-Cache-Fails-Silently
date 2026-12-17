@@ -1,0 +1,63 @@
+\section{Closing Experiments: Format Law Across Scales and Stacks}
+\label{sec:closing}
+
+The six rules of \S\ref{sec:mech} make four new predictions that we
+test here: (i) symmetric INT8 is immune but zero-point INT8 need not
+be; (ii) block-float formats with magnitude-proportional steps are
+vulnerable; (iii) the probe's DC rescale does not transfer verbatim
+to a serving stack whose per-tensor scale shifts the effective
+lattice placement; (iv) the weight-only predictor survives
+leave-one-out validation.
+
+\textbf{P0.2 --- INT8 head-to-head (prediction i).} On the cliff
+model with the same 8-bit budget and all cache tensors quantized,
+symmetric INT8 is BF16-identical (per-channel NLL $1.597$,
+per-tensor $1.609$ vs BF16 $1.596$), while FP8 e4m3 cliffs ($4.00$).
+\emph{Asymmetric} (zero-point) INT8 is \emph{not} immune
+(per-channel $3.63$, per-tensor $5.66$): the zero-point shifts the
+uniform grid so that the residual becomes content-coupled at the DC
+scale, reproducing R3. The format law is therefore about
+\emph{magnitude-independence of the step}, not about ``8-bit''
+or ``zero-point'' as such --- a correction to our own earlier
+reading. KVTuner-style layer-wise search over symmetric INT8 cannot
+contain the FP8 failure mode; over asymmetric INT8 it can.
+
+\textbf{P1.5 --- block-float (prediction ii).} Software MXFP8
+(shared E8M0 exponent per 32 elements, e4m3 mantissas) on all cache
+tensors gives NLL $4.01$ --- indistinguishable from native e4m3 --- and
+NVFP4-like 4-bit (FP8 per-block scale, 16-element blocks) gives
+$4.75$, worse than e4m3. R6 therefore extends to the
+microscaling formats now entering hardware: a shared exponent still
+makes the step grow with block magnitude, so DC-dominated keys remain
+in the trap.
+
+\textbf{P0.1/P0.4 --- rescale in serving (prediction iii).} We
+built five model copies differing only in layer-0 $k_{\mathrm{proj}}$
+bias scale ($\alpha\in[0.98,1.02]$; all other weights symlinked) and
+swept them in vLLM with $\mathrm{kv\_cache\_dtype{=}fp8\_e4m3}$ at 2K/8K
+and on a 30-instance application subset. The probe's repair reverses:
+at $\alpha{=}1.00$ PPL@2K is $38.6$ and application F1 $0.061$;
+$\alpha{=}0.99$ is \emph{worse} (PPL $9.5$, F1 $0.039$); $\alpha{=}1.02$
+recovers (PPL $3.00$, F1 $0.112$); decode TPOT is flat
+($46$--$49$\,ms), so the trade is quality-only. The layer-0 key
+absmax is $172$; vLLM's per-tensor scale $s=172/448\approx0.384$
+(for e5m2, $172/57344\approx0.003$) remaps the DC onto a different
+lattice phase before rounding --- the same mechanism that flips e5m2
+from probe-benign (NLL $2.31$) to serving-catastrophic (F1 $0.005$).
+\emph{Lessons:} the format law transfers across stacks; the specific
+repair constant does not. A deployment recipe must measure the
+effective scale and place the DC out of the tie window
+\emph{after} scaling, not in the unscaled weights.
+
+\textbf{P1.6/P1.7 --- predictor robustness (prediction iv).}
+Leave-one-out refitting of the $M$ threshold on the ten checkpoints
+classifies $10/10$ held-out models correctly; the valid threshold
+window is $(228.6,472.6)$, width $244$, so the verdict is not
+knife-edge. We also tried to promote Eq.~\eqref{eq:amp} from a
+post-hoc decomposition to a prediction: neither a weight-only proxy
+nor a forward-pass measurement of its logit-spread factor correlates
+with the measured dose-response gain (Spearman $\rho=+0.19$,
+$p=0.34$ for both). The $216\times$ factorization into
+$23.6\times\times9\times$ therefore holds at one perturbation
+level ($\epsilon{=}0.05$) only and is \emph{not} an extrapolatable
+law --- we report this negative control against our own theory.

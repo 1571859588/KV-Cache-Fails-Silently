@@ -1,0 +1,2 @@
+{"arm": "bf16_baseline", "set": "hotpotqa", "score": 0.6046}
+{"arm": "bf16_baseline", "set": "qasper", "score": 0.473}

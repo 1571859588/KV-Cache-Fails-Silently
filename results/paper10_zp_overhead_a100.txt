@@ -1,0 +1,5 @@
+device=cuda shape=(16, 8, 32768, 128) fp8_bytes=536.9MB
+symmetric         6.839 ms     78.5 GB/s
+per-channel zp    9.852 ms     54.5 GB/s
+overhead        +44.06%  (dequant path only)
+metadata: one fp16 zero-point + scale per (head, channel); 4.1 KB for this layer

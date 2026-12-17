@@ -1,0 +1,2 @@
+{"model": "Qwen2.5-1.5B", "transform": "permute", "kv": "bf16", "nll": 9.9021, "ppl": 19971.937, "bias_param": "model.layers.0.self_attn.k_proj.bias", "applied": "permute", "seed": 0, "n_quantized_tensors": 0, "protocol": "generic_cache_fakequant_bias_transform"}
+{"model": "Qwen2.5-1.5B", "transform": "permute", "kv": "fp8", "nll": 10.1677, "ppl": 26047.571, "bias_param": "model.layers.0.self_attn.k_proj.bias", "applied": "permute", "seed": 0, "n_quantized_tensors": 56, "protocol": "generic_cache_fakequant_bias_transform"}

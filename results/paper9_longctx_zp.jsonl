@@ -1,0 +1,10 @@
+{"model": "Qwen2.5-7B-base", "ctx": 8192, "arm": "bf16", "nll_bf16": 0.8486, "nll": 0.8486, "gap": 0.0, "ppl": 2.336, "protocol": "longctx_fakequant_k_only"}
+{"model": "Qwen2.5-7B-base", "ctx": 8192, "arm": "post_sym", "nll_bf16": 0.8486, "nll": 1.1153, "gap": 0.2667, "ppl": 3.051, "protocol": "longctx_fakequant_k_only"}
+{"model": "Qwen2.5-7B-base", "ctx": 8192, "arm": "post_zp", "nll_bf16": 0.8486, "nll": 0.8497, "gap": 0.0011, "ppl": 2.339, "protocol": "longctx_fakequant_k_only"}
+{"model": "Qwen2.5-7B-base", "ctx": 16384, "arm": "bf16", "nll_bf16": 1.597, "nll": 1.597, "gap": 0.0, "ppl": 4.938, "protocol": "longctx_fakequant_k_only"}
+{"model": "Qwen2.5-7B-base", "ctx": 16384, "arm": "post_sym", "nll_bf16": 1.597, "nll": 2.4819, "gap": 0.8849, "ppl": 11.964, "protocol": "longctx_fakequant_k_only"}
+{"model": "Qwen2.5-7B-base", "ctx": 16384, "arm": "post_zp", "nll_bf16": 1.597, "nll": 1.5887, "gap": -0.0084, "ppl": 4.897, "protocol": "longctx_fakequant_k_only"}
+{"model": "Qwen2.5-7B-base", "ctx": 8192, "arm": "pre_sym", "nll_bf16": 0.8486, "nll": 5.9073, "gap": 5.0587, "ppl": 367.723, "protocol": "longctx_fakequant_k_only"}
+{"model": "Qwen2.5-7B-base", "ctx": 8192, "arm": "pre_zp", "nll_bf16": 0.8486, "nll": 0.8462, "gap": -0.0023, "ppl": 2.331, "protocol": "longctx_fakequant_k_only"}
+{"model": "Qwen2.5-7B-base", "ctx": 16384, "arm": "pre_sym", "nll_bf16": 1.597, "nll": 7.1531, "gap": 5.5561, "ppl": 1278.111, "protocol": "longctx_fakequant_k_only"}
+{"model": "Qwen2.5-7B-base", "ctx": 16384, "arm": "pre_zp", "nll_bf16": 1.597, "nll": 1.5951, "gap": -0.0019, "ppl": 4.929, "protocol": "longctx_fakequant_k_only"}

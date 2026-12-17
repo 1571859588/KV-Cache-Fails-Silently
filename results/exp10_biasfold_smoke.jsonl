@@ -1,0 +1,4 @@
+{"arm": "zero_bias", "step": 0, "nll_bf16": 9.3145, "ppl_bf16": 11097.34, "nll_fp8": 9.3945, "ppl_fp8": 12022.04, "gap_nll": 0.08, "bias_norm": 0.0, "phase": "pre"}
+{"arm": "zero_bias", "step": 4, "nll_bf16": 7.9004, "ppl_bf16": 2698.47, "nll_fp8": 7.9544, "ppl_fp8": 2848.214, "gap_nll": 0.054, "bias_norm": 0.0, "phase": "final"}
+{"arm": "keep_bias", "step": 0, "nll_bf16": 1.5962, "ppl_bf16": 4.934, "nll_fp8": 4.0039, "ppl_fp8": 54.813, "gap_nll": 2.4077, "bias_norm": 604.0, "phase": "pre"}
+{"arm": "keep_bias", "step": 4, "nll_bf16": 1.5871, "ppl_bf16": 4.89, "nll_fp8": 3.7158, "ppl_fp8": 41.09, "gap_nll": 2.1286, "bias_norm": 604.0, "phase": "final"}

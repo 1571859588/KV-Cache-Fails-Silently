@@ -1,0 +1,10 @@
+{"model": "Qwen2.5-0.5B", "kv": "bf16", "nll": 2.9202, "ppl": 18.546, "n_quantized_tensors": 0, "protocol": "generic_cache_fakequant"}
+{"model": "Qwen2.5-0.5B", "kv": "fp8", "nll": 2.9217, "ppl": 18.573, "n_quantized_tensors": 48, "protocol": "generic_cache_fakequant"}
+{"model": "Qwen2.5-1.5B", "kv": "bf16", "nll": 2.5391, "ppl": 12.668, "n_quantized_tensors": 0, "protocol": "generic_cache_fakequant"}
+{"model": "Qwen2.5-1.5B", "kv": "fp8", "nll": 2.7481, "ppl": 15.613, "n_quantized_tensors": 56, "protocol": "generic_cache_fakequant"}
+{"model": "Meta-Llama-3-8B", "kv": "bf16", "nll": 2.0583, "ppl": 7.833, "n_quantized_tensors": 0, "protocol": "generic_cache_fakequant"}
+{"model": "Meta-Llama-3-8B", "kv": "fp8", "nll": 2.0631, "ppl": 7.87, "n_quantized_tensors": 64, "protocol": "generic_cache_fakequant"}
+{"model": "opt-1.3b", "kv": "bf16", "nll": 2.8182, "ppl": 16.747, "n_quantized_tensors": 0, "protocol": "generic_cache_fakequant"}
+{"model": "opt-1.3b", "kv": "fp8", "nll": 2.8293, "ppl": 16.933, "n_quantized_tensors": 48, "protocol": "generic_cache_fakequant"}
+{"model": "master", "kv": "bf16", "nll": 3.9049, "ppl": 49.645, "n_quantized_tensors": 0, "protocol": "generic_cache_fakequant"}
+{"model": "master", "kv": "fp8", "nll": 4.035, "ppl": 56.541, "n_quantized_tensors": 48, "protocol": "generic_cache_fakequant"}
