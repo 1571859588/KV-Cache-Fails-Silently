@@ -1,0 +1,9 @@
+{"model": "glm-4-9b-chat", "kv": "bf16", "offset": 0, "n1": 1024, "n2": 256, "nll": 5.0477, "n_quantized_tensors": 0}
+{"model": "glm-4-9b-chat", "kv": "bf16", "offset": 0, "n1": 1024, "n2": 256, "nll": 5.0477, "n_quantized_tensors": 0}
+{"model": "glm-4-9b-chat", "kv": "fp8", "offset": 0, "n1": 1024, "n2": 256, "nll": 5.1824, "n_quantized_tensors": 80}
+{"model": "glm-4-9b-chat", "kv": "bf16", "offset": 1024, "n1": 1024, "n2": 256, "nll": 4.1801, "n_quantized_tensors": 0}
+{"model": "glm-4-9b-chat", "kv": "fp8", "offset": 1024, "n1": 1024, "n2": 256, "nll": 4.3009, "n_quantized_tensors": 80}
+{"model": "glm-4-9b-chat", "kv": "bf16", "offset": 2048, "n1": 1024, "n2": 256, "nll": 3.2092, "n_quantized_tensors": 0}
+{"model": "glm-4-9b-chat", "kv": "fp8", "offset": 2048, "n1": 1024, "n2": 256, "nll": 3.274, "n_quantized_tensors": 80}
+{"model": "glm-4-9b-chat", "kv": "bf16", "offset": 3072, "n1": 1024, "n2": 256, "nll": 4.2811, "n_quantized_tensors": 0}
+{"model": "glm-4-9b-chat", "kv": "fp8", "offset": 3072, "n1": 1024, "n2": 256, "nll": 4.332, "n_quantized_tensors": 80}
