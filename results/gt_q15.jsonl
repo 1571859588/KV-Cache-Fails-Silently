@@ -1,0 +1,8 @@
+{"model": "Qwen1.5-7B-Chat", "kv": "bf16", "offset": 0, "n1": 1024, "n2": 256, "nll": 1.7631, "n_quantized_tensors": 0}
+{"model": "Qwen1.5-7B-Chat", "kv": "fp8", "offset": 0, "n1": 1024, "n2": 256, "nll": 1.7661, "n_quantized_tensors": 64}
+{"model": "Qwen1.5-7B-Chat", "kv": "bf16", "offset": 1024, "n1": 1024, "n2": 256, "nll": 2.2205, "n_quantized_tensors": 0}
+{"model": "Qwen1.5-7B-Chat", "kv": "fp8", "offset": 1024, "n1": 1024, "n2": 256, "nll": 2.2256, "n_quantized_tensors": 64}
+{"model": "Qwen1.5-7B-Chat", "kv": "bf16", "offset": 2048, "n1": 1024, "n2": 256, "nll": 2.8472, "n_quantized_tensors": 0}
+{"model": "Qwen1.5-7B-Chat", "kv": "fp8", "offset": 2048, "n1": 1024, "n2": 256, "nll": 2.8499, "n_quantized_tensors": 64}
+{"model": "Qwen1.5-7B-Chat", "kv": "bf16", "offset": 3072, "n1": 1024, "n2": 256, "nll": 3.008, "n_quantized_tensors": 0}
+{"model": "Qwen1.5-7B-Chat", "kv": "fp8", "offset": 3072, "n1": 1024, "n2": 256, "nll": 3.0077, "n_quantized_tensors": 64}
