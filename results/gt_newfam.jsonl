@@ -1,0 +1,16 @@
+{"model": "pythia-2.8b", "kv": "bf16", "offset": 0, "n1": 1024, "n2": 256, "nll": 2.111, "n_quantized_tensors": 0}
+{"model": "pythia-2.8b", "kv": "fp8", "offset": 0, "n1": 1024, "n2": 256, "nll": 2.2209, "n_quantized_tensors": 64}
+{"model": "pythia-2.8b", "kv": "bf16", "offset": 1024, "n1": 1024, "n2": 256, "nll": 2.36, "n_quantized_tensors": 0}
+{"model": "pythia-2.8b", "kv": "fp8", "offset": 1024, "n1": 1024, "n2": 256, "nll": 2.5349, "n_quantized_tensors": 64}
+{"model": "pythia-2.8b", "kv": "bf16", "offset": 2048, "n1": 1024, "n2": 256, "nll": 2.4901, "n_quantized_tensors": 0}
+{"model": "pythia-2.8b", "kv": "fp8", "offset": 2048, "n1": 1024, "n2": 256, "nll": 2.6323, "n_quantized_tensors": 64}
+{"model": "pythia-2.8b", "kv": "bf16", "offset": 3072, "n1": 1024, "n2": 256, "nll": 2.9058, "n_quantized_tensors": 0}
+{"model": "pythia-2.8b", "kv": "fp8", "offset": 3072, "n1": 1024, "n2": 256, "nll": 3.1512, "n_quantized_tensors": 64}
+{"model": "Baichuan2-7B-Chat", "kv": "bf16", "offset": 0, "n1": 1024, "n2": 256, "nll": 1.5122, "n_quantized_tensors": 0}
+{"model": "Baichuan2-7B-Chat", "kv": "bf16", "offset": 1024, "n1": 1024, "n2": 256, "nll": 2.1337, "n_quantized_tensors": 0}
+{"model": "Baichuan2-7B-Chat", "kv": "fp8", "offset": 1024, "n1": 1024, "n2": 256, "nll": 2.1225, "n_quantized_tensors": 64}
+{"model": "Baichuan2-7B-Chat", "kv": "bf16", "offset": 2048, "n1": 1024, "n2": 256, "nll": 2.5118, "n_quantized_tensors": 0}
+{"model": "Baichuan2-7B-Chat", "kv": "fp8", "offset": 2048, "n1": 1024, "n2": 256, "nll": 2.5086, "n_quantized_tensors": 64}
+{"model": "Baichuan2-7B-Chat", "kv": "bf16", "offset": 3072, "n1": 1024, "n2": 256, "nll": 2.9161, "n_quantized_tensors": 0}
+{"model": "Baichuan2-7B-Chat", "kv": "fp8", "offset": 3072, "n1": 1024, "n2": 256, "nll": 2.912, "n_quantized_tensors": 64}
+{"model": "Baichuan2-7B-Chat", "kv": "fp8", "offset": 0, "n1": 1024, "n2": 256, "nll": 1.5157, "n_quantized_tensors": 64}
