@@ -8,3 +8,5 @@
 {"coverage": "all", "centering": "zp", "offset": 1024, "nll": 1.6306}
 {"coverage": "l0", "centering": "sym", "offset": 2048, "nll": 4.5945}
 {"coverage": "l0", "centering": "zp", "offset": 2048, "nll": 2.0053}
+{"coverage": "all", "centering": "sym", "offset": 2048, "nll": 4.6758}
+{"coverage": "all", "centering": "zp", "offset": 2048, "nll": 2.0025}
