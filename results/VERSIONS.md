@@ -507,3 +507,28 @@ min-max 中点、加了不必要的 rescale。经三次迭代修复：
 筛选/预测器/径向几何/完美排序全部在标记为 Exploratory 的附录里。
 
 37 页 0/0。artifact 已推送。
+
+---
+
+## v3.17（2026-12-19 最终）：R7（lean accept）响应——三项收尾
+
+R7 是自 R1 以来最高分（lean toward acceptance），结构重组生效。
+
+三项收尾修改：
+1. **Fixed-Q/K/V 提升到主文**：从附录移到 "Placement staircase" 段前，
+   作为独立段落（含公式、数字、三个文本的结果范围）
+2. **配置表完善**：6 列（Result/Engine/Backend/Scale/Patch/Scope）×
+   8 行，涵盖全部 headline 结果（含 engine commit、sm_89、stock vs
+   patch 状态）
+3. **内容耦合收窄**：related work 中 "content-coupled rounding
+   distortion" → "offset-sensitive rounding"，加 "evidence for content
+   coupling as the dominant pathway is bounded"；mechanism 段加
+   "(this coupling has not been established as the dominant causal
+   pathway)"
+
+37 页 0/0、主文 9 页。
+
+**七份真实审稿最终轨迹**：
+accept → W-accept → W-accept → W-reject → W-accept → W-accept → **accept**
+
+**投稿文件**：`latex_icml/build/main_anon.pdf`
