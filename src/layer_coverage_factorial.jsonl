@@ -1,0 +1,10 @@
+{"coverage": "l0", "centering": "sym", "offset": 0, "nll": 4.9852}
+{"coverage": "l0", "centering": "zp", "offset": 0, "nll": 1.601}
+{"coverage": "all", "centering": "sym", "offset": 0, "nll": 5.1078}
+{"coverage": "all", "centering": "zp", "offset": 0, "nll": 1.6022}
+{"coverage": "l0", "centering": "sym", "offset": 1024, "nll": 5.0125}
+{"coverage": "l0", "centering": "zp", "offset": 1024, "nll": 1.6289}
+{"coverage": "all", "centering": "sym", "offset": 1024, "nll": 5.0151}
+{"coverage": "all", "centering": "zp", "offset": 1024, "nll": 1.6306}
+{"coverage": "l0", "centering": "sym", "offset": 2048, "nll": 4.5945}
+{"coverage": "l0", "centering": "zp", "offset": 2048, "nll": 2.0053}
