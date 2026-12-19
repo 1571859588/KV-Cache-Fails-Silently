@@ -532,3 +532,25 @@ R7 是自 R1 以来最高分（lean toward acceptance），结构重组生效。
 accept → W-accept → W-accept → W-reject → W-accept → W-accept → **accept**
 
 **投稿文件**：`latex_icml/build/main_anon.pdf`
+
+---
+
+## v3.18（2026-12-19 最终投稿版）：ICML 评审 rebuttal 落实
+
+评审 6/10（Marginally Accept, Poster），6 条修改全部落地：
+
+1. **摘要边界强化**："Limits:" 句从三个词扩展为完整边界声明（Qwen 限定、
+   DC 是必要非充分、权重不可做安全证书、Pattern Layer 是假说）
+2. **关键局限前移**："Boundaries and architectural implication" 段加入
+   主文 Conclusion 前（skip-0 是补丁/无 fused kernel/筛选是粗筛/
+   Pattern Layer 无可计算观测）
+3. **术语简化**：binade/ULP/tie/phase 以括号形式嵌入 §Binade Ties
+   开头，不再单独占段
+4. **非 Qwen 审计正文汇总**：7 个家族（Llama/Qwen3/Phi/Yi/Mistral/
+   Baichuan2/glm-4-9b）+ pythia（mild 非 DC 桶=BLOOM 同类），区别于
+   layer-0 lattice trap
+5. **Pattern Layer 假说状态**：已在摘要和 boundaries 段明确标注
+6. **架构启示**：移除 k_proj.bias（Qwen3/Llama/Mistral/Phi 已做）=
+   消除必要条件
+
+37 页 0/0、主文 9 页（Conclusion p9）。
