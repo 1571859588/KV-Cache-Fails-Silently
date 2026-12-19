@@ -1,0 +1,8 @@
+{"arm": "pc_minmax_mid", "offset": 0, "nll": 1.5993}
+{"arm": "pc_token_mean", "offset": 0, "nll": 1.5997}
+{"arm": "global_per_dim", "offset": 1024, "nll": 6.3903}
+{"arm": "pc_minmax_mid", "offset": 1024, "nll": 1.6258}
+{"arm": "pc_token_mean", "offset": 1024, "nll": 1.6293}
+{"arm": "global_per_dim", "offset": 2048, "nll": 5.868}
+{"arm": "pc_minmax_mid", "offset": 2048, "nll": 2.0067}
+{"arm": "pc_token_mean", "offset": 2048, "nll": 2.0021}
