@@ -554,3 +554,22 @@ accept → W-accept → W-accept → W-reject → W-accept → W-accept → **ac
    消除必要条件
 
 37 页 0/0、主文 9 页（Conclusion p9）。
+
+---
+
+## v3.19（2026-12-19 终版）：调研驱动迭代 + 事故恢复
+
+**Regex 事故恢复**：R7 figure 标注的贪婪正则误删了 700 行内容
+（5 个主文 section + bibliography + 7 个附录 section）。
+从 release 版恢复附录 + 重建缺失 section + 修复全部引用。
+
+**调研驱动的新增内容**：
+1. **PRO-KV 引用**（arXiv:2612.19709）— 三处入文（related work /
+   conclusion / coordinate systems），标注为 pre-RoPE 均值减除的
+   kernel-level 实现
+2. **修复路线分类学**（五类别：中心化/旋转/混合精度/块浮点/运行时
+   告警）— 加入 "The Fix" 附录开头，用 enumerate 结构化
+3. **部署管线建议**（离线筛查 → AutoSkip/PRO-KV 部署 → 监控）—
+   加入 Deployment Guidance
+
+30 页 0/0。
