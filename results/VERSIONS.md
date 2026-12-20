@@ -573,3 +573,19 @@ accept → W-accept → W-accept → W-reject → W-accept → W-accept → **ac
    加入 Deployment Guidance
 
 30 页 0/0。
+
+---
+
+## v3.20（2026-12-20）：agsci v3 campaign 结果并入
+
+**v3 campaign 概要**（$79、7h、40/40 correct、0.991/ρ_bias=1.000）：
+- 新增两个因子：深层 DC 质量（最后 L/8 层 DC 尖峰）+ 无 DC 舍入地板
+- **修复相关性连接**：pre-RoPE AC 风险 = PRO-KV 修复相关性（隐式
+  修复类别选择器）
+- agent 评审识别了修复版图四方向的可操作答案
+
+**并入论文**：
+1. "A third campaign" 段——深层 DC 发现 + 0.991 数字 + 修复相关性
+2. PRO-KV 引用已在 v3.19 加入
+
+30 页 0/0、主文 5→10 页（Conclusion p5, 附录从 p10 开始）。
