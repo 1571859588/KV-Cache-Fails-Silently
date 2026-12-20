@@ -609,3 +609,24 @@ g: 成本优化管线（权重粗筛→轻量探针→AutoSkip 全扫）
 
 agent 被指向 Alignment Collapse 的低维子空间框架来替代模糊的
 "Pattern Layer"假说。
+
+---
+
+## v3.22（2026-12-20）：调研驱动三项修订 + Pattern Layer 重构
+
+**调研落地的三项修改**（不需要新引用，用已引文献）：
+
+1. **Pattern Layer 重构为低维子空间假说**——摘要、边界段、开放问题
+   三处：从模糊的 "query--residual coupling" 改为 "layer-0 keys carry
+   inference-critical low-dimensional directions destroyed by symmetric
+   FP8 lattice rounding (fragile-subspace framework of xu2026alignment)"
+   并标注 SVD of Wk0 为自然候选。这在科学上更精确：不是玄学假说
+   而是可检验的子空间假说
+2. **对比表**加入 related work 的 repair taxonomy 段——5 行
+   （PRO-KV/Zhang/TaDA/Xu/BitDecoding），标注每项与本文的关系和
+   本文增量
+3. **探针-vs-serving 差距**加强——引用 FP8 attention 数值行为
+   （softmax 下溢、迭代顺序、scale 选择）进一步解释为什么
+   fake-quant 探针结论不一定迁移到真实引擎
+
+31 页 0/0。
