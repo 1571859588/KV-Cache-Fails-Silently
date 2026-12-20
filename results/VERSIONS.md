@@ -589,3 +589,23 @@ accept → W-accept → W-accept → W-reject → W-accept → W-accept → **ac
 2. PRO-KV 引用已在 v3.19 加入
 
 30 页 0/0、主文 5→10 页（Conclusion p5, 附录从 p10 开始）。
+
+---
+
+## v3.21（2026-12-20）：ICML 7/10 评审两项必改落地 + v4 campaign 启动
+
+**ICML 7/10（Weak Accept → Accept）两项必改**：
+1. **三层缓解分层**（探针/可部署补丁/kernel 根因修复）加入主文
+   Conclusion 前——enumerate 结构，每层标注工程门槛
+2. **Canary 局限显式化**——摘要区加 "smoke-alarm-class" 定位
+   （AUC 0.95 / TPR 0.75 / 25% 漏报），明确为辅助告警非安全保证
+
+31 页 0/0。
+
+**v4 campaign 启动**：调研驱动的三个新方向——
+e: 修复类别预测（PRO-KV 修复相关性显式化）
+f: 子空间识别（低维推理关键方向从 Wk0 SVD 提取）
+g: 成本优化管线（权重粗筛→轻量探针→AutoSkip 全扫）
+
+agent 被指向 Alignment Collapse 的低维子空间框架来替代模糊的
+"Pattern Layer"假说。
