@@ -643,3 +643,24 @@ agent 被指向 Alignment Collapse 的低维子空间框架来替代模糊的
 损伤 → 筛查统计量量化 PRO-KV 修复的预期收益
 
 31 页 0/0。
+
+---
+
+## v3.24（2026-12-21）：3/10 评审响应——新颖性聚焦
+
+针对 3/10 评审"原创性被挤压"的核心批评，三项修改：
+
+1. **摘要新颖性聚焦**：从泛泛的"FP8 KV-cache can silently destroy"
+   改为 "exhibits a lattice-trap failure mode distinct from previously
+   reported DC-offset or outlier-channel problems: the floating-point
+   binade boundary produces content-coupled rounding residuals"
+   ——明确区分本文发现（FP8 晶格陷阱）与已有观察（DC 偏移）
+2. **对比表定位锐化**：从 "we diagnose, they fix" 改为 "our
+   contribution is the FP8-specific lattice-trap characterization,
+   the alpha-matched evaluation protocol, and the probe-to-rollout
+   gap---not the DC-offset observation itself"
+3. **融合 kernel 缺失显式化**：加 "we do not provide a kernel
+   prototype, and system-level performance with the centering
+   overhead remains an open engineering problem"
+
+32 页 0/0。
