@@ -630,3 +630,16 @@ agent 被指向 Alignment Collapse 的低维子空间框架来替代模糊的
    fake-quant 探针结论不一定迁移到真实引擎
 
 31 页 0/0。
+
+---
+
+## v3.23（2026-12-21）：agsci v4 campaign 结果并入
+
+**双平面发现**：sink-block DC 主导度决定读出平面——
+- D_sink ≥ 5（sink 主导）→ pre-RoPE 平面（冻结 DC 是损伤载体）
+- D_sink < 5（分散注意力）→ storage 平面（RoPE 已将 DC 变为良性振荡）
+
+**PRO-KV 修复相关性显式化**：M_dither = per-channel centering 移除的
+损伤 → 筛查统计量量化 PRO-KV 修复的预期收益
+
+31 页 0/0。
