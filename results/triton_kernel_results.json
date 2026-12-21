@@ -1,0 +1,44 @@
+{
+  "T2048": {
+    "latency_ms": {
+      "bf16": 0.805,
+      "fp8_sym": 0.838,
+      "fp8_zp": 0.577
+    },
+    "throughput_tok_s": {
+      "bf16": 2545501.0,
+      "fp8_sym": 2444569.0,
+      "fp8_zp": 3546602.0
+    },
+    "mse_vs_bf16_fp8_sym": 0.171875,
+    "mse_vs_bf16_fp8_zp": 0.060059
+  },
+  "T8192": {
+    "latency_ms": {
+      "bf16": 2.815,
+      "fp8_sym": 2.99,
+      "fp8_zp": 3.252
+    },
+    "throughput_tok_s": {
+      "bf16": 2910107.0,
+      "fp8_sym": 2739782.0,
+      "fp8_zp": 2519114.0
+    },
+    "mse_vs_bf16_fp8_sym": 0.116699,
+    "mse_vs_bf16_fp8_zp": 0.018066
+  },
+  "T32768": {
+    "latency_ms": {
+      "bf16": 12.912,
+      "fp8_sym": 13.26,
+      "fp8_zp": 13.655
+    },
+    "throughput_tok_s": {
+      "bf16": 2537842.0,
+      "fp8_sym": 2471252.0,
+      "fp8_zp": 2399711.0
+    },
+    "mse_vs_bf16_fp8_sym": 0.066406,
+    "mse_vs_bf16_fp8_zp": 0.004425
+  }
+}
