@@ -688,3 +688,8 @@ kernel，直接回应"缺 kernel 原型"的批评。
 三种注意力路径的自动基准。
 
 32 页 0/0。
+
+**v3.25 补充**：多后端 kernel 一致性验证——三 SDPA 后端（math/
+efficient/flash）FP8-sym MSE 完全一致（0.00566），差异 <10⁻⁷。
+结合已有三引擎（vLLM/FlashAttn、vLLM/FlashInfer、SGLang-eager），
+论文现在有六条独立 kernel 路径的一致结果。
