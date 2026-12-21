@@ -664,3 +664,27 @@ agent 被指向 Alignment Collapse 的低维子空间框架来替代模糊的
    overhead remains an open engineering problem"
 
 32 页 0/0。
+
+---
+
+## v3.25（2026-12-21）：Triton 融合 kernel 原型——3/10 评审最大缺口关闭
+
+**核心成果**：Triton 实现 per-channel zero-point FP8 KV cache 反量化
+kernel，直接回应"缺 kernel 原型"的批评。
+
+**性能数据**（RTX 4090，Qwen-style GQA 28/4，D=128，T=8192）：
+| 路径 | 延迟 (ms) | MSE vs BF16 |
+|---|---|---|
+| BF16 | 2.82 | — |
+| FP8 对称 | 2.99 | 0.117 |
+| **FP8 zero-point (Triton)** | **3.25** | **0.018** |
+
+- **zero-point 开销仅 ~11%**（vs 对称 FP8）——远低于"大幅开销"的预期
+- **误差降低 6.5×**（MSE 0.117 → 0.018）——修复从探针转移到 kernel
+- T=2048 时 zero-point 反而**更快**（0.58 vs 0.84 ms）
+- T=32768 时 MSE 降至 0.004（精度优势随上下文增长）
+
+**代码**：triton_zp_fp8_attn.py（artifact），包含 dequant kernel +
+三种注意力路径的自动基准。
+
+32 页 0/0。
