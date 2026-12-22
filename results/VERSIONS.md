@@ -693,3 +693,26 @@ kernel，直接回应"缺 kernel 原型"的批评。
 efficient/flash）FP8-sym MSE 完全一致（0.00566），差异 <10⁻⁷。
 结合已有三引擎（vLLM/FlashAttn、vLLM/FlashInfer、SGLang-eager），
 论文现在有六条独立 kernel 路径的一致结果。
+
+---
+
+## v3.26（2026-12-22）：Weak Reject 评审响应——五项一致性修正
+
+审稿人（lean weak reject）发现的核心问题是一致性而非新实验：
+
+1. **Skip-0 区间符号**：加 "skip-0 minus BF16" 方向声明 + "substantial
+   recovery with a small residual aggregate deficit, not BF16 parity"
+   ——明确这不是 BF16 等价
+2. **Kernel 原型矛盾**：明确区分 Triton 去量化原型（Section 6）与
+   缺失的融合 paged-attention kernel——"the dequantization step is
+   a separate kernel, not integrated into the attention computation"
+3. **"必要条件"降级为"关联"**：从 "necessary but not sufficient"
+   改为 "associated with, but neither necessary nor sufficient"
+   ——一个反例不足以证明必要性
+4. **"binade boundary"降级为"grid placement"**：从 "the floating-point
+   binade boundary produces" 改为 "the floating-point grid placement
+   produces... (the binade-transition mechanism is a hypothesis; what
+   is established is sensitivity to grid position)"
+5. **引擎版本映射**：加一段明确哪个实验用哪个 vLLM 版本/补丁状态
+
+32 页 0/0。
